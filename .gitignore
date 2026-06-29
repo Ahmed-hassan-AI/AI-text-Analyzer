@@ -50,8 +50,8 @@ huggingface/
 # PyTorch Cache
 torch_cache/
 
-# Model Files (إذا خزنتها داخل المشروع)
-models/
+
+
 checkpoints/
 
 # Docker
